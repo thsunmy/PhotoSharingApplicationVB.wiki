@@ -5,4 +5,4 @@ Created the Photo controller
   - the actions consists of Index, Display and Create
 Create the following Views
   - Views for PhotoController consists of:-
-       Index, Display 
+       Index, Display, Create
